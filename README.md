@@ -205,6 +205,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
@@ -319,6 +320,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2409-count-days-spent-together](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/2409-count-days-spent-together/) | Easy |
@@ -345,6 +347,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
