@@ -270,6 +270,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/0009-palindrome-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/0319-bulb-switcher/) | Medium |
 | [0412-fizz-buzz](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/0412-fizz-buzz/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -659,4 +660,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
