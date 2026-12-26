@@ -82,6 +82,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
@@ -122,6 +123,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -199,6 +201,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3886-sum-of-sortable-integers](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Union-Find
@@ -492,6 +495,7 @@
 | [3360-stone-removal-game](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
