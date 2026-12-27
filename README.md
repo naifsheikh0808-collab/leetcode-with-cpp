@@ -301,6 +301,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3894-traffic-signal-color](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3894-traffic-signal-color/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -363,6 +364,7 @@
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3894-traffic-signal-color/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Dynamic Programming
@@ -496,6 +498,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/naifsheikh0808-collab/leetcode-with-cpp/tree/main/3894-traffic-signal-color/) | Easy |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
